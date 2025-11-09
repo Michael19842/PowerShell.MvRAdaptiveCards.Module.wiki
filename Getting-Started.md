@@ -57,7 +57,7 @@ You can set default values for your Adaptive Cards by using the `Start-CardSetup
 ```powershell
 Start-CardSetupGuide
 ```
-[wizzard image](Images/Wizzard.png)
+[wizzard image](Images/Wizard.png)
 
 Follow the steps in the guide to set up your environments defaults for easier use of the module.
 
