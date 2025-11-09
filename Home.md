@@ -30,10 +30,12 @@ MvRAdaptiveCards is a feature rich PowerShell module that provides a framework o
 
 
 ## 📦 Installation
+Install the module from the PowerShell Gallery using the following command:
 
 ```powershell
 Install-Module -Name MvRAdaptiveCards
 ```
+> **Note**: This module is compatible with PowerShell 5.1, however, for the best experience, using it with **PowerShell 7.x** or later is recommended.
 
 Compatible with PowerShell 5.1 and later versions.
 
@@ -91,9 +93,11 @@ New-AdaptiveCard {
 - Performance optimization
 
 ## 🆘 Support
+For help and support, check out the following resources:
 
 - **Issues**: [GitHub Issues](https://github.com/Michael19842/PowerShell.MvRAdaptiveCards.Module/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/Michael19842/PowerShell.MvRAdaptiveCards.Module/discussions)
+If you have questions or need assistance, feel free to start a discussion or open an issue on GitHub. 
 - **PowerShell Gallery**: [MvRAdaptiveCards](https://www.powershellgallery.com/packages/MvRAdaptiveCards)
 
 ## 📝 Contributing
