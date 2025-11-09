@@ -67,25 +67,24 @@ Follow the steps in the guide to set up your environments defaults for easier us
 ## Display Methods
 The module supports multiple ways to display cards:
 
-`Out-CardPreview` - Opens a preview window to view the card without interaction
-`Get-CardResponse` supports several `-ViewMethod` options:
+- `Out-CardPreview` - Opens a preview window to view the card without interaction
+- `Get-CardResponse` supports several `-ViewMethod` options:
     - `EdgeApp` - Opens the card in a popup window using Edge App mode
     - `Browser` - Outputs the card to the default web browser
-`Out-OnlineDesigner` - Opens the card in the Adaptive Cards online designer for editing
+- `Out-OnlineDesigner` - Opens the card in the Adaptive Cards online designer for editing
 
-For ease of use, there is also
-`Get-ACR` - a shorthand command that defaults to EdgeApp view method with autosize and hidden header.
-
-
-### EdgeApp (Recommended)
-
-Opens the card in a standalone window:
+You can also not use any display method and just generate the JSON payload for further use:
 
 ```powershell
 New-AdaptiveCard {
-    New-CardTextBlock -Text "EdgeApp Display"
-} | Get-CardResponse -ViewMethod EdgeApp -WindowWidth 600
+    New-CardTextBlock -Text "Hello World!" -Size Large -Weight Bolder
+    New-CardTextBlock -Text "This is my first Adaptive Card created with PowerShell" -Wrap
+} 
 ```
+> This will output the Adaptive Card JSON to the console, which you can then use in other applications or services that support Adaptive Cards.
+
+For ease of use, there is also
+`Get-ACR` - a shorthand command that defaults to EdgeApp view method with autosize and hidden header.
 
 
 ## Understanding the Syntax
@@ -113,7 +112,7 @@ New-AdaptiveCard {
 ## Adding Interactive Elements
 
 ### Input Fields
-
+Adding input fields allows users to provide data that can be captured when the card is submitted. Here's an example of a card with text input fields:
 
 ```powershell
 New-AdaptiveCard {
