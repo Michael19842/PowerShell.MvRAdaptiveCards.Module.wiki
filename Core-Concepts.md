@@ -1,6 +1,21 @@
 # Core Concepts
 
-Understanding the core concepts of MvRAdaptiveCards will help you build powerful and maintainable cards.
+Understanding the core concepts of MvRAdaptiveCards will help you build powerful and maintainable cards. The module is designed with several key concepts in mind:
+
+1: `Open source` - MvRAdaptiveCards is fully open source, allowing you to inspect, modify, and contribute to the codebase. Collaborate on GitHub is encouraged to help improve the module for everyone and is therefore transparent in its development.
+
+2: `Strictly limited to Adaptive Cards` - The module focuses exclusively on Adaptive Cards, ensuring that all features and functions align with the Adaptive Cards framework. This specialization allows for deep integration and support for the latest Adaptive Card features. This focus ensures that users can rely on the module for all their Adaptive Card needs without unnecessary bloat or unrelated features.
+
+3: `Built in/for PowerShell` - The module is designed specifically for PowerShell users, leveraging PowerShell's strengths and idioms. This makes it easy for PowerShell users to adopt and use the module effectively. Users familiar with PowerShell will find the syntax and patterns intuitive and aligned with their existing knowledge.
+
+4: `Ready to go` - The module is designed to be ready for immediate use, with sensible defaults and easy setup. Users can quickly create and display Adaptive Cards without extensive configuration, making it accessible for both beginners and experienced users. The module will use default settings to streamline the card creation process. 
+
+5: `Strict dependency management` - The module minimizes external dependencies, leveraging only well-known open source solutions and Microsoft-defined libraries/CDN-sources where necessary. This approach reduces potential risks associated with third-party dependencies, such as security vulnerabilities or compatibility issues. By relying on well-established and trusted sources, the module ensures stability and reliability for users.
+
+> Note: While the module minimizes dependencies, it may still utilize certain Microsoft-defined libraries or CDN sources to ensure compatibility with the Adaptive Cards framework. 
+
+6: `No sketchy stuff` - The module adheres to best practices in PowerShell module development, ensuring that it is secure, reliable, and maintainable. Users can trust that the module follows established guidelines and standards, providing a solid foundation for building Adaptive Cards. There is no telemetry, data collection, or any form of tracking implemented in the module. User privacy and security are prioritized, ensuring that no personal or usage data is collected or transmitted. (Microsoft libraries used are subject to their own privacy policies and terms of use.) 
+This commitment to quality ensures that users can confidently use the module in their projects without concerns about security or reliability.
 
 ## Card Structure
 
@@ -32,6 +47,19 @@ New-AdaptiveCard {
     }
 }
 ```
+## Design Patterns
+The module is designed around several key patterns to facilitate card creation and card usage.
+
+1. **Declarative Syntax**: The module uses a declarative syntax that allows you to define your card structure in a clear and concise manner. This makes it easy to understand and modify your card layouts.
+
+2. **Hierarchical Structure**: The use of nested containers and elements reflects the hierarchical nature of Adaptive Cards. This allows for complex layouts to be built up from simple components.
+
+3. **Reusable Components**: The module encourages the creation of reusable card components. This means you can define a card layout once and reuse it across different cards, promoting consistency and reducing duplication. Through the use of **templates**, you can easily create dynamic cards that adapt to different data inputs.
+
+4. **Integration with PowerShell**: The module is designed to work seamlessly with PowerShell, leveraging its features and idioms. This makes it easy for PowerShell users to adopt and use the module effectively.
+
+5. **Extensibility**: The module is built to be extensible, allowing users to create custom elements and actions as needed. This ensures that the module can evolve with the needs of its users. These extensions can be easily integrated into the existing card structure.
+
 
 ## Elements vs Containers vs Actions
 
@@ -58,7 +86,7 @@ Elements are the building blocks of a card. They display content but don't conta
 
 ### Containers
 
-Containers hold and organize other elements. They provide layout and grouping.
+Containers hold and organize other elements. They provide layout and grouping. Some containers can also be used like elements trough the intergrated features of the module. (e.g., FactSet, Table)
 
 **Common Containers:**
 - `New-CardContainer` - General container with `-Items { }`
@@ -71,7 +99,7 @@ Containers hold and organize other elements. They provide layout and grouping.
 
 ### Actions
 
-Actions provide interactivity. They respond to user clicks.
+Actions provide interactivity. They can only be added within an `ActionSet`, or in the **actions** area of the card. They can respond to click or tap events, triggering behaviors like submitting data or opening URLs.
 
 **Common Actions:**
 - `New-CardActionSubmit` - Submit form data
