@@ -2,6 +2,8 @@
 
 Welcome to the **MvRAdaptiveCards** PowerShell Module Wiki! This comprehensive guide will help you master creating, posting, and working with Adaptive Cards in PowerShell.
 
+> **Work in progress**: This wiki is actively being developed. Some sections may be incomplete or under construction. Check back soon for updates!
+
 ## 📚 Quick Links
 
 - [Getting Started](Getting-Started)
@@ -64,7 +66,7 @@ New-AdaptiveCard {
 - Styling and themes
 
 ### [Function Categories](Function-Reference)
-- **Card Creation**: `New-AdaptiveCard`, `Get-CardResponse`
+- **Card Creation**: `New-AdaptiveCard`
 - **Elements**: Text, Images, Icons, Charts, Progress bars
 - **Containers**: Columns, Container, FactSet, Table
 - **Inputs**: Text, Date, Time, Number, Toggle, ChoiceSet
