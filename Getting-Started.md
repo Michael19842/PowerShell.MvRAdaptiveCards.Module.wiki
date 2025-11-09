@@ -26,10 +26,11 @@ Import-Module MvRAdaptiveCards
 ```
 
 When importing the module you have the benefit of seeing the banner.
+```
  ┌────╗
  │ >_ │ MvRAdaptiveCards version 0.9.5
  ╚────┘ - PowerShell Module for creating Adaptive Cards
-
+````
 ## Your First Card
 
 Let's create a simple "Hello World" card:
