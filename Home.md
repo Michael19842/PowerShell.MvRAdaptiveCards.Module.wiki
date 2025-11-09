@@ -45,16 +45,16 @@ New-AdaptiveCard {
     New-CardActionSet -Actions {
         New-CardActionOpenUrl -Title "Learn More" -Url "https://adaptivecards.io"
     }
-} | Get-CardResponse -ViewMethod EdgeApp 
+} | Get-CardResponse
 ```
 
 ## 📖 Documentation Sections
 
 ### [Getting Started](Getting-Started)
-- Installation
-- Your first card
-- Understanding the syntax
-- Display methods
+- [Installation](Getting-Started#installation)
+- [Your first card](Getting-Started#your-first-card)
+- [Understanding the syntax](Getting-Started#understanding-the-syntax)
+- [Display methods](Getting-Started#display-methods)
 
 ### [Core Concepts](Core-Concepts)
 - Card structure
